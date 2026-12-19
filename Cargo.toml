@@ -1,0 +1,11 @@
+[workspace]
+resolver = "2"
+members = [
+    "backend",
+    "tools/license-tool",
+]
+
+[workspace.package]
+version = "1.0.0"
+edition = "2021"
+license = "LicenseRef-Chairbook-Demo"

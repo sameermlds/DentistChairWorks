@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: chairbook-demo
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/v1/health
+    autoDeploy: true
+    envVars:
+      - key: CHAIRBOOK_MODE
+        value: demo
+      - key: CHAIRBOOK_HOST
+        value: 0.0.0.0
+      - key: CHAIRBOOK_DATA_DIR
+        value: /app/data

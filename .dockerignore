@@ -1,0 +1,10 @@
+target/
+frontend/node_modules/
+frontend/dist/
+data/
+screenshots/
+.git/
+.kilo/
+.env
+*.log
+.DS_Store
